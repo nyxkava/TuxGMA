@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=TuxGMA
+GenericName=Garry's Mod Workshop Manager
+Comment=Manage, pack, extract, and publish Garry's Mod addons on Linux
+Exec=tuxgma %f
+Icon=tuxgma
+Terminal=false
+Categories=Game;
+MimeType=application/x-gma;
+StartupWMClass=tuxgma
+Keywords=gmod;garrysmod;gma;gmad;gmpublish;workshop;steam;linux;

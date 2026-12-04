@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tuxgma"
+version = "1.0.0"
+description = "Linux-native Garry's Mod Addon Manager, Pure-Python GMAD v3 Engine & Steam Workshop Publisher"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.11"
+keywords = ["garrysmod", "gmod", "gma", "gmad", "gmpublish", "steam-workshop", "linux", "pyside6"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: X11 Applications :: Qt",
+    "Intended Audience :: Developers",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Games/Entertainment",
+    "Topic :: Utilities",
+]
+dependencies = [
+    "PySide6>=6.7.0",
+    "Pillow>=10.4.0",
+]
+
+[project.scripts]
+tuxgma = "main:main"
+
+[tool.setuptools]
+py-modules = ["main"]
+packages = ["tuxgma", "tuxgma.core", "tuxgma.ui"]
