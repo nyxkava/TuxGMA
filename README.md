@@ -77,7 +77,7 @@ You can also pass a `.gma` archive or addon folder directly, or use headless CLI
 sudo apt update
 sudo apt install -y python3 python3-venv python3-pyside6.qtwidgets python3-pyside6.qtsvg python3-pil
 
-git clone https://github.com/your-username/tuxgma.git
+git clone https://github.com/nyxkava/tuxgma.git
 cd tuxgma
 python3 -m venv .venv
 .venv/bin/pip install -r requirements.txt
@@ -88,7 +88,7 @@ python3 -m venv .venv
 ```bash
 sudo pacman -S --needed python pyside6 python-pillow
 
-git clone https://github.com/your-username/tuxgma.git
+git clone https://github.com/nyxkava/tuxgma.git
 cd tuxgma
 python main.py
 ```
